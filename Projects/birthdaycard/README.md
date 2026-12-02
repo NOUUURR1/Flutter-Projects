@@ -1,17 +1,61 @@
-# birthdaycard
+# 🎂 Birthday Card App
 
-A new Flutter project.
+A simple and cheerful Birthday Card application built with **Flutter** and **Dart**.
 
-## Getting Started
+This project displays a birthday greeting card with a festive image, creating a clean and friendly way to celebrate someone's special day.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- A simple and clean birthday card UI.
+- Birthday greeting with a festive image.
+- Custom layout using Flutter widgets.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Built With
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** – UI development framework.
+- **Dart** – Programming language.
+
+## 📂 Project Structure
+
+```text
+birthdaycard/
+├── images/
+│   └── happy_birth.png
+├── lib/
+│   ├── main.dart
+│   └── my_card.dart
+├── pubspec.yaml
+└── README.md
+```
+
+## 🚀 Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/NOUUURR1/Flutter-Projects.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Flutter-Projects/Projects/birthdaycard
+   ```
+
+3. Get the dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## 🎯 Purpose
+
+This project is part of my Flutter learning journey, where I practice building user interfaces and improving my Dart and Flutter skills.
