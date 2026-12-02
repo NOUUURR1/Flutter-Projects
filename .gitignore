@@ -22,3 +22,8 @@ android/local.properties
 birthdaycard/linux/flutter/generated_*
 birthdaycard/macos/Flutter/GeneratedPluginRegistrant.swift
 birthdaycard/windows/flutter/generated_*
+
+# Flutter generated platform files
+**/linux/flutter/generated_*
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/windows/flutter/generated_*
