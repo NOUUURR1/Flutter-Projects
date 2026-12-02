@@ -15,12 +15,18 @@ This project displays a birthday greeting card with a festive image, creating a 
 - **Flutter** – UI development framework.
 - **Dart** – Programming language.
 
+## 📸 App Screenshot
+
+![Birthday Card App](screenshots/birthday-card.png)
+
 ## 📂 Project Structure
 
 ```text
 birthdaycard/
 ├── images/
 │   └── happy_birth.png
+├── screenshots/
+│   └── birthday-card.png
 ├── lib/
 │   ├── main.dart
 │   └── my_card.dart
