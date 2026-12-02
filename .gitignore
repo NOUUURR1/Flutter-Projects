@@ -1,0 +1,24 @@
+
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Android
+android/.gradle/
+android/local.properties
+
+# Generated platform files
+birthdaycard/linux/flutter/generated_*
+birthdaycard/macos/Flutter/GeneratedPluginRegistrant.swift
+birthdaycard/windows/flutter/generated_*
