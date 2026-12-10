@@ -1,0 +1,27 @@
+import 'package:flutter/material.dart';
+
+// ignore: must_be_immutable
+class Category extends StatelessWidget {
+  Category({Key? key, this.text, this.color ,this.onTap}) : super(key: key);
+  String? text;
+  Color? color;
+  Function()? onTap;
+
+  @overridegit add Projects/tokuapp
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.only(left: 24),
+        alignment: Alignment.centerLeft,
+        width: double.infinity,
+        height: 50,
+        color: color,
+        child: Text(text!,
+            style: const TextStyle(
+              color: Colors.white,
+            )),
+      ),
+    );
+  }
+}
