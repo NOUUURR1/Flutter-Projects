@@ -1,0 +1,22 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:newsapp/models/article_model.dart';
+import 'package:newsapp/widgets/news_tile.dart';
+
+class NewsListView extends StatelessWidget {
+  final List<ArticleModel> articles;
+
+  const NewsListView({super.key, required this.articles});
+
+  @override
+  Widget build(BuildContext context) {
+    return SliverList(
+      delegate: SliverChildBuilderDelegate(
+        childCount: articles.length,
+        (context, index) => Padding(
+          padding: const EdgeInsets.only(bottom: 20),
+          child: NewsTile(articleModel: articles[index]),
+        ),
+      ),
+    );
+  }
+}
